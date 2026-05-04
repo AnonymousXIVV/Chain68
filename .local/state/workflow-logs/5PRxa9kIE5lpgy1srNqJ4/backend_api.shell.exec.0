@@ -1,0 +1,40 @@
+Applied migrations: (none)
+Current schema version: 18
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+  - 0008_unify_people.sql
+  - 0009_trades_enabled.sql
+  - 0010_card_limits.sql
+  - 0011_card_details.sql
+  - 0012_crypto_addresses.sql
+  - 0013_cards_enabled.sql
+  - 0014_platform_settings.sql
+  - 0015_settings_history.sql
+  - 0016_user_preferences.sql
+  - 0017_user_avatar.sql
+  - 0018_password_changed_at.sql
+[Mon May  4 19:46:10 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Mon May  4 19:46:18 2026] 127.0.0.1:56436 Accepted
+[Mon May  4 19:46:18 2026] 127.0.0.1:56436 [200]: GET /api/client/cards
+[Mon May  4 19:46:18 2026] 127.0.0.1:56436 Closing
+[Mon May  4 19:46:18 2026] 127.0.0.1:56438 Accepted
+[Mon May  4 19:46:18 2026] 127.0.0.1:56438 [200]: GET /api/client/messages?limit=1
+[Mon May  4 19:46:18 2026] 127.0.0.1:56438 Closing
+[Mon May  4 19:46:18 2026] 127.0.0.1:56444 Accepted
+[Mon May  4 19:46:18 2026] 127.0.0.1:56444 [200]: GET /api/platform/settings
+[Mon May  4 19:46:18 2026] 127.0.0.1:56444 Closing
+[Mon May  4 19:46:18 2026] 127.0.0.1:56452 Accepted
+[Mon May  4 19:46:20 2026] 127.0.0.1:56452 [200]: GET /api/market/fx-rates
+[Mon May  4 19:46:20 2026] 127.0.0.1:56452 Closing
+[Mon May  4 19:46:20 2026] 127.0.0.1:56458 Accepted
+[Mon May  4 19:46:20 2026] 127.0.0.1:56458 [200]: GET /api/market/tradfi
+[Mon May  4 19:46:20 2026] 127.0.0.1:56458 Closing
+[Mon May  4 19:46:20 2026] 127.0.0.1:56466 Accepted
+[Mon May  4 19:46:21 2026] 127.0.0.1:56466 [200]: GET /api/market/fx-rates
+[Mon May  4 19:46:21 2026] 127.0.0.1:56466 Closing
